@@ -808,8 +808,9 @@ ArcadeDB
 After execution, the benchmark generates:
 
 ```text
-benchmark_results.csv
-benchmark_results.txt
+results/
+├── benchmark_results.csv
+├── benchmark_results.txt
 ```
 
 The CSV contains machine-readable benchmark measurements.
@@ -821,12 +822,10 @@ The TXT file contains the human-readable benchmark report and final comparison.
 # 11. Repository Structure
 
 ```text
-graph-database-benchmark/
+cognodb-graph-database-benchmark/
 │
 ├── README.md
 ├── pom.xml
-├── benchmark_results.csv       # Machine-readable benchmark results
-├── benchmark_results.txt       # Human-readable benchmark results
 │
 ├── data/
 │   └── benchmark/
@@ -834,6 +833,9 @@ graph-database-benchmark/
 │       └── pokec-150k-relationships.csv
 │
 ├── results/
+│   ├── benchmark_results.csv
+│   ├── benchmark_results.txt
+│   ├── generate_charts.py
 │   ├── 1-hop-latency.png
 │   ├── 2-hop-latency.png
 │   ├── 3-hop-latency.png
