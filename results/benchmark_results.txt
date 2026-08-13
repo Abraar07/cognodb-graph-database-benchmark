@@ -1,0 +1,74 @@
+GRAPH DATABASE BENCHMARK RESULTS
+================================
+
+DATABASE: Apache AGE
+--------------------------------
+1-Hop: P50 = 197.715 ms | P95 = 397.546 ms | Avg = 220.042 ms | Success = 100 | Failed = 0
+2-Hop: P50 = 198.160 ms | P95 = 396.960 ms | Avg = 215.868 ms | Success = 100 | Failed = 0
+3-Hop: P50 = 199.115 ms | P95 = 396.316 ms | Avg = 218.932 ms | Success = 100 | Failed = 0
+Point Lookup: P50 = 196.910 ms | P95 = 390.486 ms | Avg = 202.982 ms | Success = 100 | Failed = 0
+Indexed Lookup: P50 = 0.718 ms | P95 = 0.902 ms | Avg = 0.738 ms | Success = 100 | Failed = 0
+Aggregation: FAILED / NO VALID RESULT
+Mixed Workload: 4.63 ops/sec | Concurrency: 20 | Read: 80% | Write: 20% | Success: 63 | Failed: 0
+Footprint: Storage = 79.33 MB | Memory = N/A
+
+DATABASE: CognoDB
+--------------------------------
+1-Hop: P50 = 621.889 ms | P95 = 631.780 ms | Avg = 623.128 ms | Success = 100 | Failed = 0
+2-Hop: P50 = 622.790 ms | P95 = 641.869 ms | Avg = 625.369 ms | Success = 100 | Failed = 0
+3-Hop: P50 = 614.843 ms | P95 = 645.776 ms | Avg = 619.728 ms | Success = 100 | Failed = 0
+Point Lookup: P50 = 621.536 ms | P95 = 629.850 ms | Avg = 622.754 ms | Success = 100 | Failed = 0
+Indexed Lookup: P50 = 622.501 ms | P95 = 631.503 ms | Avg = 623.873 ms | Success = 100 | Failed = 0
+Aggregation: P50 = 1394.838 ms | P95 = 1471.836 ms | Avg = 1404.108 ms | Success = 100 | Failed = 0
+Mixed Workload: 32.47 ops/sec | Concurrency: 20 | Read: 80% | Write: 20% | Success: 344 | Failed: 0
+Footprint: Storage = N/A | Memory = N/A
+
+DATABASE: Memgraph
+--------------------------------
+1-Hop: P50 = 2.152 ms | P95 = 11.796 ms | Avg = 4.710 ms | Success = 100 | Failed = 0
+2-Hop: P50 = 2.189 ms | P95 = 3.336 ms | Avg = 4.128 ms | Success = 100 | Failed = 0
+3-Hop: P50 = 1.892 ms | P95 = 8.328 ms | Avg = 4.332 ms | Success = 100 | Failed = 0
+Point Lookup: P50 = 1.887 ms | P95 = 6.814 ms | Avg = 3.959 ms | Success = 100 | Failed = 0
+Indexed Lookup: P50 = 1.571 ms | P95 = 6.383 ms | Avg = 3.296 ms | Success = 100 | Failed = 0
+Aggregation: P50 = 105.906 ms | P95 = 177.382 ms | Avg = 119.874 ms | Success = 100 | Failed = 0
+Mixed Workload: 142.66 ops/sec | Concurrency: 20 | Read: 80% | Write: 20% | Success: 1672 | Failed: 0
+Footprint: Storage = N/A | Memory = N/A
+
+DATABASE: FalkorDB
+--------------------------------
+1-Hop: P50 = 0.724 ms | P95 = 1.860 ms | Avg = 0.885 ms | Success = 100 | Failed = 0
+2-Hop: P50 = 0.594 ms | P95 = 0.700 ms | Avg = 0.602 ms | Success = 100 | Failed = 0
+3-Hop: P50 = 0.903 ms | P95 = 1.174 ms | Avg = 0.916 ms | Success = 100 | Failed = 0
+Point Lookup: P50 = 0.826 ms | P95 = 2.381 ms | Avg = 1.120 ms | Success = 100 | Failed = 0
+Indexed Lookup: P50 = 0.496 ms | P95 = 0.608 ms | Avg = 0.507 ms | Success = 100 | Failed = 0
+Aggregation: P50 = 84.259 ms | P95 = 106.513 ms | Avg = 76.208 ms | Success = 100 | Failed = 0
+Mixed Workload: 1147.11 ops/sec | Concurrency: 20 | Read: 80% | Write: 20% | Success: 11542 | Failed: 0
+Footprint: Storage = N/A | Memory = 59.00 MB
+
+DATABASE: ArcadeDB
+--------------------------------
+1-Hop: P50 = 2.565 ms | P95 = 8.018 ms | Avg = 4.031 ms | Success = 100 | Failed = 0
+2-Hop: P50 = 2.001 ms | P95 = 3.087 ms | Avg = 2.682 ms | Success = 100 | Failed = 0
+3-Hop: P50 = 1.716 ms | P95 = 2.510 ms | Avg = 1.967 ms | Success = 100 | Failed = 0
+Point Lookup: P50 = 1.771 ms | P95 = 2.813 ms | Avg = 2.029 ms | Success = 100 | Failed = 0
+Indexed Lookup: P50 = 2.170 ms | P95 = 3.930 ms | Avg = 2.668 ms | Success = 100 | Failed = 0
+Aggregation: P50 = 209.690 ms | P95 = 304.545 ms | Avg = 229.996 ms | Success = 100 | Failed = 0
+Mixed Workload: 541.34 ops/sec | Concurrency: 20 | Read: 80% | Write: 20% | Success: 4691 | Failed: 761
+Footprint: Storage = 85.80 MB | Memory = N/A
+
+
+FINAL COMPARISON - 8 METRICS
+============================
+
+Database       1-Hop P50/P95      2-Hop P50/P95      3-Hop P50/P95      Point P50/P95      Index P50/P95      Agg P50/P95        Mixed ops/sec        Storage / Memory      
+--------------------------------------------------------------------------------------------------------------------------------
+AGE            197.71/397.55      198.16/396.96      199.11/396.32      196.91/390.49      0.72/0.90          FAILED             4.63                 79.33 MB / N/A        
+CognoDB        621.89/631.78      622.79/641.87      614.84/645.78      621.54/629.85      622.50/631.50      1394.84/1471.84    32.47                N/A / N/A             
+Memgraph       2.15/11.80         2.19/3.34          1.89/8.33          1.89/6.81          1.57/6.38          105.91/177.38      142.66               N/A / N/A             
+FalkorDB       0.72/1.86          0.59/0.70          0.90/1.17          0.83/2.38          0.50/0.61          84.26/106.51       1147.11              N/A / 59.00 MB        
+ArcadeDB       2.56/8.02          2.00/3.09          1.72/2.51          1.77/2.81          2.17/3.93          209.69/304.55      541.34               85.80 MB / N/A        
+
+Latency values are P50/P95 in milliseconds.
+Mixed workload uses the stated concurrency and read/write mix.
+N/A means the resource metric was not observable.
+FAILED means the benchmark did not produce a valid result.
